@@ -1,5 +1,4 @@
 - 👋 Hi, I’m @JainamKariya
-- 👀 I’m interested in AIML
 - 🌱 I’m currently learning ML
 - 📫 How to reach me - jainamkariya@gmail.com
 

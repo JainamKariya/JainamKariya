@@ -1,4 +1,5 @@
 - 👋 Hi, I’m @JainamKariya
+- 🖥️ Data Science Enthusiast
 - 🌱 I’m currently learning ML
 - 📫 How to reach me - jainamkariya@gmail.com
 

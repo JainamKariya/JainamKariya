@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @JainamKariya
+- I’m @JainamKariya
 - B.Tech in Mechanical Engineering with Honours in Robotics
 - CFD and Aerodynamics Practicer
 - Solidworks, Ansys, Matlab. 

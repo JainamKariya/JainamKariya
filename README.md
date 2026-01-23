@@ -1,6 +1,7 @@
 - 👋 Hi, I’m @JainamKariya
-- 🖥️ Data Science Enthusiast
-- 🌱 I’m currently learning ML
+- B.Tech in Mechanical Engineering with Honours in Robotics
+- CFD and Aerodynamics Practicer
+- Solidworks, Ansys, Matlab. 
 - 📫 How to reach me - jainamkariya@gmail.com
 
 <!---

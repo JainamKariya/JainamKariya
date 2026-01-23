@@ -2,7 +2,7 @@
 - B.Tech in Mechanical Engineering with Honours in Robotics
 - CFD and Aerodynamics Practicer
 - Solidworks, Ansys, Matlab. 
-- 📫 How to reach me - jainamkariya@gmail.com
+- How to reach me - jainamkariya@gmail.com
 
 <!---
 JainamKariya/JainamKariya is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.

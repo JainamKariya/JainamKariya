@@ -1,7 +1,7 @@
 - I’m @JainamKariya
 - B.Tech in Mechanical Engineering with Honours in Robotics
 - CFD and Aerodynamics Practicer
-- Solidworks, Ansys, Matlab. 
+- Solidworks, Ansys, Matlab, XFLR5. 
 - How to reach me - jainamkariya@gmail.com
 
 <!---

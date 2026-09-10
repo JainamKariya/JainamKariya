@@ -1,6 +1,6 @@
-- I’m @JainamKariya
+- I’m @JainamKariya, i design Satellites🛰️
 - B.Tech in Mechanical Engineering with Honours in Robotics
-- CFD and Aerodynamics Practicer
+- FEA, Structural Design 
 - Fusion360, Solidworks, Ansys, Matlab, XFLR5. 
 - How to reach me - jainamkariya@gmail.com
 
